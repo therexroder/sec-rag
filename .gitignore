@@ -1,0 +1,89 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+*.key
+*.pem
+secrets.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+temp/
+
+# Data and vector databases
+data/
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Model cache and downloads
+.cache/
+.huggingface/
+model_cache/
+downloads/
+@.pycache/
+@.ruff_cache/
+@.mypy_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Coverage reports
+.coverage
+coverage.xml
+*.cover
+htmlcov/
+
+# uv package manager
+.uv/
+
+# Node modules (if any frontend components)
+node_modules/
+
+# Test artifacts
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Distribution and packaging
+*.tar.gz
+*.whl
+*.zip

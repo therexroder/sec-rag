@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# Cursor post-edit hook to run ruff on edited Python files
+# This hook runs after editing a file in Cursor IDE
+
+# Get the edited file path from the first argument
+EDITED_FILE="$1"
+
+# Check if the edited file is a Python file
+if [[ "$EDITED_FILE" == *.py ]]; then
+    echo "Running ruff on $EDITED_FILE"
+
+    # Run ruff format and check on the specific file
+    # Using uv run to ensure we're using the project's ruff version
+    uv run ruff format "$EDITED_FILE"
+    uv run ruff check "$EDITED_FILE" --fix
+
+    echo "Ruff formatting and linting completed for $EDITED_FILE"
+fi

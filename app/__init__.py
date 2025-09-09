@@ -1,0 +1,1 @@
+"""SEC RAG FastAPI Application."""
